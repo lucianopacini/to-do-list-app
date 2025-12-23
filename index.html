@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>To-Do List</h1>
+
+        <div class="input-group">
+            <input type="text" id="taskInput" placeholder="Scrivi i tuoi obiettivi...">
+            <button id="addBtn">Aggiungi</button>
+        </div>
+
+        <div class="filter-group">
+            <button class="filter-btn active" data-category="default">Generale</button>
+            <button class="filter-btn" data-category="lavoro">Lavoro</button>
+            <button class="filter-btn" data-category="studio">Studio</button>
+            <button class="filter-btn" data-category="tempo-libero">Tempo libero</button>
+        </div>
+
+        <ul id="taskList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
